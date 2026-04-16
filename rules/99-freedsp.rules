@@ -1,0 +1,2 @@
+# Allow user access to Moondrop FreeDSP / Conexant DSP (0x35d8:0x1496)
+SUBSYSTEM=="usb", ATTRS{idVendor}=="35d8", ATTRS{idProduct}=="1496", MODE="0666"
